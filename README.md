@@ -5,8 +5,6 @@ Je construis des démonstrateurs pour montrer, concrètement, ce que l'IA peut c
 
 **Ma règle : l'IA prépare, l'humain décide.**
 
-🎯 Je recherche un **stage de fin d'études de 6 mois à partir de février 2027** en conseil, stratégie et déploiement de l'IA.
-
 ## 🧪 Mes démonstrateurs, à tester en ligne
 
 | Démo | Ce qu'elle montre |
